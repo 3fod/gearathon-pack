@@ -64,3 +64,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-e9a80c28ee.zip` | `e9a80c28eef091740995c4f344140ec06573ece7` | 2026-11-25: terrain v19, Combat body follows you (stage 3); viewmodel item empty in third person; first-person round 2 tuning |
 | `gearathon-rp-c7bccfd99f.zip` | `c7bccfd99f013c1e822628b1b2f791da45234aa4` | 2026-11-25: terrain v19, The plot's world origin found by the shaders (probe tint + strip cells, minimap fine bits) |
 | `gearathon-rp-71bb1b568d.zip` | `71bb1b568d4ab8b792d1dd3f74ab1d1d63d43913` | 2026-11-29: terrain v19, Underwater overlay transparent: the probe strip stays readable in water (no purple border fog while swimming) |
+| `gearathon-rp-cdaca3bfb1.zip` | `cdaca3bfb1f7bba5fe4fb48cbf527c471702ca02` | 2026-11-29: terrain v19, Clouds: old sky back over the map (fixed shift for the plot move) |
