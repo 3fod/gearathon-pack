@@ -66,3 +66,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-71bb1b568d.zip` | `71bb1b568d4ab8b792d1dd3f74ab1d1d63d43913` | 2026-11-29: terrain v19, Underwater overlay transparent: the probe strip stays readable in water (no purple border fog while swimming) |
 | `gearathon-rp-cdaca3bfb1.zip` | `cdaca3bfb1f7bba5fe4fb48cbf527c471702ca02` | 2026-11-29: terrain v19, Clouds: old sky back over the map (fixed shift for the plot move) |
 | `gearathon-rp-63fbb3e2aa.zip` | `63fbb3e2aa299a6b6c4da01399429eedee398077` | 2026-11-29: terrain v19, Clouds: shift uses the MEGA plot origin |
+| `gearathon-rp-f289b31c30.zip` | `f289b31c307945f5a0577d39f9c8140a46daf880` | 2026-11-29: terrain v19, Clouds back to the 8 Nov sky.fsh (shift reverted, Hobmoves: sky wobbled) |
