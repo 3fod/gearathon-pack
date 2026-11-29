@@ -67,3 +67,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-cdaca3bfb1.zip` | `cdaca3bfb1f7bba5fe4fb48cbf527c471702ca02` | 2026-11-29: terrain v19, Clouds: old sky back over the map (fixed shift for the plot move) |
 | `gearathon-rp-63fbb3e2aa.zip` | `63fbb3e2aa299a6b6c4da01399429eedee398077` | 2026-11-29: terrain v19, Clouds: shift uses the MEGA plot origin |
 | `gearathon-rp-f289b31c30.zip` | `f289b31c307945f5a0577d39f9c8140a46daf880` | 2026-11-29: terrain v19, Clouds back to the 8 Nov sky.fsh (shift reverted, Hobmoves: sky wobbled) |
+| `gearathon-rp-cb7edc8f8f.zip` | `cb7edc8f8f232c77fcdf232f891a2e8b05405c59` | 2026-11-29: terrain v19, Shifted clouds back + sky direction measured from the bobbed eye (Hobmoves: view bobbing wobble) |
