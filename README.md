@@ -69,3 +69,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-f289b31c30.zip` | `f289b31c307945f5a0577d39f9c8140a46daf880` | 2026-11-29: terrain v19, Clouds back to the 8 Nov sky.fsh (shift reverted, Hobmoves: sky wobbled) |
 | `gearathon-rp-cb7edc8f8f.zip` | `cb7edc8f8f232c77fcdf232f891a2e8b05405c59` | 2026-11-29: terrain v19, Shifted clouds back + sky direction measured from the bobbed eye (Hobmoves: view bobbing wobble) |
 | `gearathon-rp-268ae2b6fa.zip` | `268ae2b6fa6f2085389fbb3fe38a7caa83236681` | 2026-12-01: terrain v19, Smelting: bloom/raw/giant ore art, bloom cooling, Craftsman pass (Pull/Load/Pump) |
+| `gearathon-rp-344f5642c3.zip` | `344f5642c3a64ae57036d3e403853449b4f2871b` | 2026-11-30: terrain v19, Smelting fixes: steady HUD, gauges at the bottom, GUI scales (268ae2b6fa with five HUD shaders swapped) |
