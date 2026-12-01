@@ -72,3 +72,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-c65fa41dfe.zip` | `c65fa41dfeab006ae18b57df980ff8d8249771b6` | 2026-12-01: terrain v19, Smelting-fixes pack moved back from the temporary host Hobmoves/df-packs (same content as 344f5642c3) |
 | `gearathon-rp-de7c4f6599.zip` | `de7c4f6599f92c98f63dd3d8957de90706c9f274` | 2026-12-01: terrain v19 |
 | `gearathon-rp-93e719835a.zip` | `93e719835ac73a8da68eb73a8229f384157d83cf` | 2026-12-01: terrain v19, smelting round 2: quality gauge, smelt picker, Space to leave |
+| `gearathon-rp-6e6139898c.zip` | `6e6139898c1cc39c67b3c6702cf62f93e0dc1f71` | 2026-12-01: terrain v19, loading screen |
