@@ -70,3 +70,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-cb7edc8f8f.zip` | `cb7edc8f8f232c77fcdf232f891a2e8b05405c59` | 2026-11-29: terrain v19, Shifted clouds back + sky direction measured from the bobbed eye (Hobmoves: view bobbing wobble) |
 | `gearathon-rp-268ae2b6fa.zip` | `268ae2b6fa6f2085389fbb3fe38a7caa83236681` | 2026-12-01: terrain v19, Smelting: bloom/raw/giant ore art, bloom cooling, Craftsman pass (Pull/Load/Pump) |
 | `gearathon-rp-c65fa41dfe.zip` | `c65fa41dfeab006ae18b57df980ff8d8249771b6` | 2026-12-01: terrain v19, Smelting-fixes pack moved back from the temporary host Hobmoves/df-packs (same content as 344f5642c3) |
+| `gearathon-rp-de7c4f6599.zip` | `de7c4f6599f92c98f63dd3d8957de90706c9f274` | 2026-12-01: terrain v19 |
