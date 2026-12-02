@@ -79,3 +79,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-31395b1afa.zip` | `31395b1afa08218f7ee68d7d6075429f47fce866` | 2026-12-02: terrain v19, Step 3 anvil: plot logic, bars, VFX models, sounds |
 | `gearathon-rp-085248eeb0.zip` | `085248eeb048024193d3b63ef4978cdf63dd4d28` | 2026-12-02: terrain v19, Anvil rings round 3: flat rhythm rings, quick bloom reheat |
 | `gearathon-rp-a5a45bd3e0.zip` | `a5a45bd3e0f360681c3e67753816d4123bd15f26` | 2026-12-02: terrain v19, Anvil round 4: pixel-art ring glyph |
+| `gearathon-rp-cdcdad45cb.zip` | `cdcdad45cb1acc290b11113514feeefbd3799706` | 2026-12-02: terrain v19, Perf pass: cheaper biome post effect (textureLod in branches, fog/gust skips), volcanic glow at 480x270 |
