@@ -76,3 +76,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-f1acc89d1e.zip` | `f1acc89d1ee23de3188431c0ec22e32b480d573e` | 2026-12-01: terrain v19, loading screen: short flames, smoke, probe after the move |
 | `gearathon-rp-a6aabdc3be.zip` | `a6aabdc3be5942bd1ffb630a20b6ba24e149494d` | 2026-12-01: terrain v19, Loading screen: no fire, glow from below, light wind-blown smoke, embers streaking left |
 | `gearathon-rp-c2db8630ec.zip` | `c2db8630ec6f24098cbfa81a198d12afc9e85163` | 2026-12-02: terrain v19, Anvil + bloom set (7 stages hot/cold, spot, ring) in the forge models |
+| `gearathon-rp-31395b1afa.zip` | `31395b1afa08218f7ee68d7d6075429f47fce866` | 2026-12-02: terrain v19, Step 3 anvil: plot logic, bars, VFX models, sounds |
