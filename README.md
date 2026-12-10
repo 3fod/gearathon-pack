@@ -83,3 +83,4 @@ hand: rebuild, add the new zip, and point the plot at it (see `updates/wildernes
 | `gearathon-rp-fc659138aa.zip` | `fc659138aaea5800db59942146ca2bbbd536c470` | 2026-12-03: terrain v19, Perf pass 2: half-res fog, cave glow and gust mask |
 | `gearathon-rp-e4b0276eec.zip` | `e4b0276eecc8bb9e516cde2c61f2793637d19a01` | 2026-12-03: terrain v19, Settings menu: graphics quality Low/Medium/High and fog on/off (6 post effect variants) |
 | `gearathon-rp-6e8d590dfe.zip` | `6e8d590dfe4b30cb4ea3a3a9dea49b98109e9c6d` | 2026-12-10: terrain v19, Forging step 4: SHAPE/HAMMER cards, blade menu, shaping; terrain v19 (out/ rebuilt without trees, minimap from the v19 pack) |
+| `gearathon-rp-bfa1982f9f.zip` | `bfa1982f9fcff5b953c12a098f0dd5695ec20e4f` | 2026-12-10: terrain v19, Forging step 4 round 3: shaping camera, AnvTap moves, blade stage models |
